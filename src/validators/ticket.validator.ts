@@ -13,28 +13,38 @@ export const createTicketValidator: ValidationChain[] = [
     .trim()
     .isLength({ min: 10 })
     .withMessage('La descripción debe tener al menos 10 caracteres'),
+  body('area_solicitante_id')
+    .notEmpty()
+    .withMessage('El área solicitante es requerida')
+    .isInt({ min: 1 })
+    .withMessage('ID de área inválido')
+    .toInt(), // Convierte string a int
   body('categoria_id')
     .optional()
     .isInt({ min: 1 })
-    .withMessage('ID de categoría inválido'),
+    .withMessage('ID de categoría inválido')
+    .toInt(),
   body('prioridad_id')
     .optional()
     .isInt({ min: 1 })
-    .withMessage('ID de prioridad inválido'),
+    .withMessage('ID de prioridad inválido')
+    .toInt(),
   body('urgencia_id')
     .optional()
     .isInt({ min: 1 })
-    .withMessage('ID de urgencia inválido'),
+    .withMessage('ID de urgencia inválido')
+    .toInt(),
   body('impacto_id')
     .optional()
     .isInt({ min: 1 })
-    .withMessage('ID de impacto inválido'),
-  body('area_solicitante_id')
+    .withMessage('ID de impacto inválido')
+    .toInt(),
+  body('subcategoria_id')
     .optional()
     .isInt({ min: 1 })
-    .withMessage('ID de área inválido'),
+    .withMessage('ID de subcategoría inválido')
+    .toInt(),
 ];
-
 export const updateTicketValidator: ValidationChain[] = [
   param('id')
     .isInt({ min: 1 })

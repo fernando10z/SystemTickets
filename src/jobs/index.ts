@@ -2,6 +2,12 @@ import { slaAlertJob } from './slaAlert.job';
 import { metricCalculationJob } from './metricCalculation.job';
 import { startNotificationJob } from '@jobs/notification.job';
 import { logger } from '@utils/logger.util';
+import { NotificationWorker } from '@services/notification/NotificationWorker';
+
+
+const worker = new NotificationWorker();
+setInterval(() => worker.processPendingNotifications(), 30000);
+
 
 /**
  * Inicializar todos los jobs del sistema

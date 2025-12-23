@@ -28,41 +28,47 @@ export class TicketRepository extends BaseRepository<Ticket> {
   /**
    * Crear ticket
    */
-  async create(data: any): Promise<number> {
-    try {
-      const sql = `
-        INSERT INTO tickets (
-          codigo, titulo, descripcion, tipo_ticket_id, categoria_id,
-          subcategoria_id, prioridad_id, urgencia_id, impacto_id,
-          estado_id, solicitante_id, area_solicitante_id, origen,
-          clasificacion_ia
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-      `;
+async create(data: any): Promise<number> {
+  try {
+    const sql = `
+      INSERT INTO tickets (
+        codigo, titulo, descripcion, tipo_ticket_id, categoria_id,
+        subcategoria_id, prioridad_id, urgencia_id, impacto_id,
+        estado_id, solicitante_id, area_solicitante_id, origen,
+        clasificacion_ia
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `;
 
-      const params = [
-        data.codigo,
-        data.titulo,
-        data.descripcion,
-        data.tipo_ticket_id,
-        data.categoria_id,
-        data.subcategoria_id || null,
-        data.prioridad_id,
-        data.urgencia_id,
-        data.impacto_id,
-        data.estado_id || 1,
-        data.solicitante_id,
-        data.area_solicitante_id,
-        data.origen || 'web',
-        data.clasificacion_ia || null,
-      ];
+    // Sanitizar: convertir undefined a null
+    const sanitize = (val: any) => val === undefined ? null : val;
 
-      const [result] = await this.pool.execute<ResultSetHeader>(sql, params);
-      return result.insertId;
-    } catch (error: any) {
-      console.error('Error al crear ticket:', error);
-      throw error;
-    }
+    const params = [
+      sanitize(data.codigo),
+      sanitize(data.titulo),
+      sanitize(data.descripcion),
+      sanitize(data.tipo_ticket_id),
+      sanitize(data.categoria_id),
+      sanitize(data.subcategoria_id),
+      sanitize(data.prioridad_id),
+      sanitize(data.urgencia_id),
+      sanitize(data.impacto_id),
+      sanitize(data.estado_id) || 1,
+      sanitize(data.solicitante_id),
+      sanitize(data.area_solicitante_id),
+      sanitize(data.origen) || 'web',
+      sanitize(data.clasificacion_ia),
+    ];
+
+    // Debug: mostrar qué parámetros se están enviando
+    console.log('📝 Parámetros INSERT:', params.map((p, i) => `[${i}]: ${p}`));
+
+    const [result] = await this.pool.execute<ResultSetHeader>(sql, params);
+    return result.insertId;
+  } catch (error: any) {
+    console.error('Error al crear ticket:', error);
+    throw error;
   }
+}
 
   /**
    * Buscar ticket por ID con joins

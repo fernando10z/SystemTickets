@@ -3,56 +3,73 @@ import { ClassificationService } from '../ia/classification/ClassificationServic
 import { AssignmentService } from './AssignmentService';
 import { SlaService } from './SlaService';
 import { AppError } from '@middleware/error.middleware';
+import { NotificationService } from '../notification/NotificationService';
 import { logger } from '@utils/logger.util';
+import { config } from '@config/environment.config';
 
 export class TicketService {
   private ticketRepository: TicketRepository;
   private classificationService: ClassificationService;
   private assignmentService: AssignmentService;
   private slaService: SlaService;
+    private notificationService: NotificationService;
 
   constructor() {
     this.ticketRepository = new TicketRepository();
     this.classificationService = new ClassificationService();
     this.assignmentService = new AssignmentService();
     this.slaService = new SlaService();
+        this.notificationService = new NotificationService();
   }
 
   /**
    * Crear ticket con clasificación automática IA
    */
-  async createTicket(data: any): Promise<any> {
-    try {
-      // 1. Clasificar con IA
-      logger.info('🤖 Clasificando ticket con IA...');
-      
-      const classification = await this.classificationService.classify(
-        data.titulo,
-        data.descripcion
-      );
+async createTicket(data: any): Promise<any> {
+  try {
+    // Validar que area_solicitante_id existe
+    if (!data.area_solicitante_id) {
+      throw new AppError('El área solicitante es requerida', 400);
+    }
 
-      logger.info('✅ Clasificación completada', {
-        categoria: classification.categoria_nombre,
-        confianza: classification.confidence.general,
-      });
+    // 1. Clasificar con IA
+    logger.info('🤖 Clasificando ticket con IA...');
+    
+    const classification = await this.classificationService.classify(
+      data.titulo,
+      data.descripcion
+    );
 
-      // 2. Preparar datos del ticket
-      const ticketData = {
-        codigo: await this.generateTicketCode(),
-        titulo: data.titulo,
-        descripcion: data.descripcion,
-        tipo_ticket_id: classification.tipo_ticket_id,
-        categoria_id: classification.categoria_id,
-        subcategoria_id: data.subcategoria_id || null,
-        prioridad_id: classification.prioridad_id,
-        urgencia_id: classification.urgencia_id,
-        impacto_id: classification.impacto_id,
-        estado_id: 1, // NUEVO
-        solicitante_id: data.solicitante_id,
-        area_solicitante_id: data.area_solicitante_id,
-        origen: data.origen || 'web',
-        clasificacion_ia: JSON.stringify(classification),
-      };
+    logger.info('✅ Clasificación completada', {
+      categoria: classification.categoria_nombre,
+      confianza: classification.confidence.general,
+    });
+
+    // 2. Preparar datos del ticket - CONVERTIR undefined a null
+    const ticketData = {
+      codigo: await this.generateTicketCode(),
+      titulo: data.titulo,
+      descripcion: data.descripcion,
+      tipo_ticket_id: classification.tipo_ticket_id ?? 3, // Default: CONSULTA
+      categoria_id: classification.categoria_id ?? 10,    // Default: CONSULTA
+      subcategoria_id: data.subcategoria_id ?? null,
+      prioridad_id: classification.prioridad_id ?? 3,     // Default: MEDIA
+      urgencia_id: classification.urgencia_id ?? 2,       // Default: MEDIA
+      impacto_id: classification.impacto_id ?? 2,         // Default: MEDIO
+      estado_id: 1, // NUEVO
+      solicitante_id: data.solicitante_id,
+      area_solicitante_id: data.area_solicitante_id,
+      origen: data.origen ?? 'web',
+      clasificacion_ia: JSON.stringify(classification),
+    };
+
+    // Validación final - asegurar que no hay undefined
+    for (const [key, value] of Object.entries(ticketData)) {
+      if (value === undefined) {
+        logger.error(`❌ Campo ${key} es undefined`);
+        throw new AppError(`Campo requerido faltante: ${key}`, 400);
+      }
+    }
 
       // 3. Crear ticket en BD
       const ticketId = await this.ticketRepository.create(ticketData);
@@ -162,15 +179,76 @@ export class TicketService {
    * Asignar ticket a técnico
    */
   async assignTicket(ticketId: number, tecnicoId: number, assignedBy: number): Promise<any> {
+    // 1. Actualizar asignación en BD
     await this.ticketRepository.updateAssignment(ticketId, tecnicoId);
 
+    // 2. Registrar en tabla de asignaciones
     await this.ticketRepository.query(`
       INSERT INTO asignacion_tickets 
       (ticket_id, tecnico_id, asignado_por_id, metodo_asignacion)
       VALUES (?, ?, ?, 'manual')
     `, [ticketId, tecnicoId, assignedBy]);
 
-    return await this.getTicketById(ticketId);
+    // 3. Obtener datos completos del ticket
+    const ticket = await this.getTicketById(ticketId);
+
+    // 4. ✅ ENVIAR NOTIFICACIÓN AL TÉCNICO
+    try {
+      logger.info(`📨 Enviando notificación de asignación al técnico ${tecnicoId}`);
+
+      const ticketUrl = `${config.app.frontendUrl || 'http://localhost/tickets'}/${ticketId}`;
+
+      // Notificación en sistema (web)
+      await this.notificationService.createAndSend({
+        usuario_destinatario_id: tecnicoId,
+        canal: 'sistema',
+        tipo: 'ticket_asignado',
+        titulo: 'Ticket Asignado',
+        mensaje: `Se te ha asignado el ticket ${ticket.codigo}: ${ticket.titulo}`,
+        ticket_id: ticketId,
+        prioridad: ticket.prioridad_nombre?.toLowerCase() || 'normal',
+        datos_adicionales: {
+          ticket_codigo: ticket.codigo,
+          ticket_titulo: ticket.titulo,
+          ticket_url: ticketUrl,
+          prioridad: ticket.prioridad_nombre,
+          categoria: ticket.categoria_nombre,
+          area_nombre: ticket.area_nombre,
+          solicitante_nombre: ticket.solicitante_nombre,
+          sla_respuesta: ticket.sla_deadline ? new Date(ticket.sla_deadline).toLocaleString('es-PE') : 'N/A',
+          sla_resolucion: ticket.sla_deadline ? new Date(ticket.sla_deadline).toLocaleString('es-PE') : 'N/A',
+        },
+      });
+
+      // Notificación por Slack
+      await this.notificationService.createAndSend({
+        usuario_destinatario_id: tecnicoId,
+        canal: 'slack',
+        tipo: 'ticket_asignado',
+        titulo: 'Ticket Asignado',
+        mensaje: `Se te ha asignado el ticket ${ticket.codigo}`,
+        ticket_id: ticketId,
+        prioridad: ticket.prioridad_nombre?.toLowerCase() || 'normal',
+        datos_adicionales: {
+          ticket_codigo: ticket.codigo,
+          ticket_titulo: ticket.titulo,
+          ticket_url: ticketUrl,
+          prioridad: ticket.prioridad_nombre,
+          categoria: ticket.categoria_nombre,
+          area_nombre: ticket.area_nombre,
+          solicitante_nombre: ticket.solicitante_nombre,
+          sla_respuesta: ticket.sla_deadline ? new Date(ticket.sla_deadline).toLocaleString('es-PE') : 'N/A',
+          sla_resolucion: ticket.sla_deadline ? new Date(ticket.sla_deadline).toLocaleString('es-PE') : 'N/A',
+        },
+      });
+
+      logger.info(`✅ Notificaciones de asignación creadas para técnico ${tecnicoId}`);
+    } catch (error: any) {
+      // No fallar si la notificación falla, solo logear
+      logger.error(`⚠️ Error al enviar notificación de asignación: ${error.message}`);
+    }
+
+    return ticket;
   }
 
   /**

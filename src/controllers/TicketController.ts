@@ -3,6 +3,7 @@ import { TicketService } from '@services/tickets/TicketService';
 import { AssignmentService } from '@services/tickets/AssignmentService';
 import { successResponse } from '@utils/response.util';
 import { logger } from '@utils/logger.util';
+import { AppError } from '@middleware/index';
 
 export class TicketController {
   private ticketService: TicketService;
@@ -19,7 +20,13 @@ export class TicketController {
    */
   create = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
-      const userId = (req as any).user.id;
+      // ✅ CORREGIDO: usar userId en lugar de id
+      const userId = req.user?.userId;
+      
+      if (!userId) {
+        throw new Error('Usuario no autenticado correctamente');
+      }
+
       const ticketData = {
         ...req.body,
         solicitante_id: userId,
@@ -87,14 +94,14 @@ export class TicketController {
     }
   };
 
-  /**
+ /**
    * Actualizar ticket
    * PATCH /api/tickets/:id
    */
   update = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const ticketId = parseInt(req.params.id);
-      const userId = (req as any).user.id;
+      const userId = req.user?.userId; // ✅ CORREGIDO
       const updateData = {
         ...req.body,
         updated_by: userId,
@@ -117,56 +124,66 @@ export class TicketController {
    * Cambiar estado del ticket
    * PATCH /api/tickets/:id/status
    */
-  changeStatus = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
-    try {
-      const ticketId = parseInt(req.params.id);
-      const userId = (req as any).user.id;
-      const { estado_id } = req.body;
+changeStatus = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
+  try {
+    const ticketId = parseInt(req.params.id);
+    const userId = req.user?.userId;
+    const { estado_id } = req.body;
 
-      logger.info(`🔄 Cambiando estado del ticket ${ticketId} a ${estado_id}`);
-
-      const ticket = await this.ticketService.changeStatus(ticketId, estado_id, userId);
-
-      logger.info(`✅ Estado cambiado: ${ticketId}`);
-
-      res.json(successResponse(ticket, 'Estado actualizado'));
-    } catch (error: any) {
-      logger.error(`❌ Error al cambiar estado: ${error.message}`);
-      next(error);
+    // ✅ Validar que userId existe
+    if (!userId) {
+      throw new AppError('Usuario no autenticado', 401);
     }
-  };
 
-  /**
+    logger.info(`🔄 Cambiando estado del ticket ${ticketId} a ${estado_id}`);
+
+    const ticket = await this.ticketService.changeStatus(ticketId, estado_id, userId);
+
+    logger.info(`✅ Estado cambiado: ${ticketId}`);
+
+    res.json(successResponse(ticket, 'Estado actualizado'));
+  } catch (error: any) {
+    logger.error(`❌ Error al cambiar estado: ${error.message}`);
+    next(error);
+  }
+};
+
+ /**
    * Asignar técnico al ticket
    * POST /api/tickets/:id/assign
    */
   assign = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
-    try {
-      const ticketId = parseInt(req.params.id);
-      const userId = (req as any).user.id;
-      const { tecnico_id } = req.body;
+  try {
+    const ticketId = parseInt(req.params.id);
+    const userId = req.user?.userId;
+    const { tecnico_id } = req.body;
 
-      logger.info(`👤 Asignando ticket ${ticketId} al técnico ${tecnico_id}`);
-
-      const ticket = await this.ticketService.assignTicket(ticketId, tecnico_id, userId);
-
-      logger.info(`✅ Ticket asignado: ${ticketId}`);
-
-      res.json(successResponse(ticket, 'Ticket asignado exitosamente'));
-    } catch (error: any) {
-      logger.error(`❌ Error al asignar ticket: ${error.message}`);
-      next(error);
+    // ✅ Validar que userId existe
+    if (!userId) {
+      throw new AppError('Usuario no autenticado', 401);
     }
-  };
 
-  /**
+    logger.info(`👤 Asignando ticket ${ticketId} al técnico ${tecnico_id}`);
+
+    const ticket = await this.ticketService.assignTicket(ticketId, tecnico_id, userId);
+
+    logger.info(`✅ Ticket asignado: ${ticketId}`);
+
+    res.json(successResponse(ticket, 'Ticket asignado exitosamente'));
+  } catch (error: any) {
+    logger.error(`❌ Error al asignar ticket: ${error.message}`);
+    next(error);
+  }
+};
+
+ /**
    * Agregar comentario al ticket
    * POST /api/tickets/:id/comments
    */
   addComment = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const ticketId = parseInt(req.params.id);
-      const userId = (req as any).user.id;
+      const userId = req.user?.userId; // ✅ CORREGIDO
       const commentData = {
         ...req.body,
         usuario_id: userId,
