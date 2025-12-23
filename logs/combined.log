@@ -1,0 +1,1884 @@
+2025-11-03 16:16:10 [info]: ✅ Middlewares inicializados
+2025-11-03 16:16:10 [info]: ✅ Rutas inicializadas
+2025-11-03 16:16:10 [info]: ✅ Manejo de errores configurado
+2025-11-03 16:16:11 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 16:16:11 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 16:16:11 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 16:16:11 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 16:16:11 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 16:16:11 [info]: 📝 Ambiente: development
+2025-11-03 16:16:11 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 16:16:11 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 16:16:11 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 16:21:53 [info]: ✅ Middlewares inicializados
+2025-11-03 16:21:53 [info]: ✅ Rutas inicializadas
+2025-11-03 16:21:53 [info]: ✅ Manejo de errores configurado
+2025-11-03 16:21:54 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 16:21:54 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 16:21:54 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 16:21:54 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 16:21:54 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 16:21:54 [info]: 📝 Ambiente: development
+2025-11-03 16:21:54 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 16:21:54 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 16:21:54 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 16:22:29 [info]: ✅ Middlewares inicializados
+2025-11-03 16:22:29 [info]: ✅ Rutas inicializadas
+2025-11-03 16:22:29 [info]: ✅ Manejo de errores configurado
+2025-11-03 16:22:29 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 16:22:29 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 16:22:29 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 16:22:29 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 16:22:29 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 16:22:29 [info]: 📝 Ambiente: development
+2025-11-03 16:22:29 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 16:22:29 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 16:22:29 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 17:46:33 [info]: ✅ Middlewares inicializados
+2025-11-03 17:46:33 [info]: ✅ Rutas inicializadas
+2025-11-03 17:46:33 [info]: ✅ Manejo de errores configurado
+2025-11-03 17:46:33 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 17:46:33 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 17:46:33 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 17:46:33 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 17:46:33 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 17:46:33 [info]: 📝 Ambiente: development
+2025-11-03 17:46:33 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 17:46:33 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 17:46:33 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 17:56:58 [info]: ✅ Middlewares inicializados
+2025-11-03 17:56:58 [info]: ✅ Rutas inicializadas
+2025-11-03 17:56:58 [info]: ✅ Manejo de errores configurado
+2025-11-03 17:56:59 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 17:56:59 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 17:56:59 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 17:56:59 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 17:56:59 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 17:56:59 [info]: 📝 Ambiente: development
+2025-11-03 17:56:59 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 17:56:59 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 17:56:59 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 17:57:25 [info]: ✅ Middlewares inicializados
+2025-11-03 17:57:25 [info]: ✅ Rutas inicializadas
+2025-11-03 17:57:25 [info]: ✅ Manejo de errores configurado
+2025-11-03 17:57:26 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 17:57:26 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 17:57:26 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 17:57:26 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 17:57:26 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 17:57:26 [info]: 📝 Ambiente: development
+2025-11-03 17:57:26 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 17:57:26 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 17:57:26 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 17:58:06 [info]: ✅ Middlewares inicializados
+2025-11-03 17:58:06 [info]: ✅ Rutas inicializadas
+2025-11-03 17:58:06 [info]: ✅ Manejo de errores configurado
+2025-11-03 17:58:06 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 17:58:06 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 17:58:06 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 17:58:06 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 17:58:06 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 17:58:06 [info]: 📝 Ambiente: development
+2025-11-03 17:58:06 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 17:58:06 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 17:58:06 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 17:58:25 [info]: ✅ Middlewares inicializados
+2025-11-03 17:58:25 [info]: ✅ Rutas inicializadas
+2025-11-03 17:58:25 [info]: ✅ Manejo de errores configurado
+2025-11-03 17:58:25 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 17:58:25 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 17:58:25 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 17:58:25 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 17:58:25 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 17:58:25 [info]: 📝 Ambiente: development
+2025-11-03 17:58:25 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 17:58:25 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 17:58:25 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 18:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-03 18:00:00 [error]: Error: Unknown column 'a.slack_channel_id' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at SlaAlertJob.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at SlaAlertJob.getTicketsProximosVencerRespuesta (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:77:34)
+    at SlaAlertJob.checkSlaAlerts (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:35:51)
+    at Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:385:18)
+    at Task.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\task.js:17:25)
+    at ScheduledTask.now (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\scheduled-task.js:38:33)
+    at Scheduler.<anonymous> (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\scheduled-task.js:25:18)
+    at Scheduler.emit (node:events:508:28)
+    at Scheduler.emit (node:domain:489:12)
+2025-11-03 18:01:03 [info]: ✅ Middlewares inicializados
+2025-11-03 18:01:03 [info]: ✅ Rutas inicializadas
+2025-11-03 18:01:03 [info]: ✅ Manejo de errores configurado
+2025-11-03 18:01:04 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 18:01:04 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 18:01:04 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 18:01:04 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 18:01:04 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 18:01:04 [info]: 📝 Ambiente: development
+2025-11-03 18:01:04 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 18:01:04 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 18:01:04 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 18:01:54 [info]: ✅ Middlewares inicializados
+2025-11-03 18:01:54 [info]: ✅ Rutas inicializadas
+2025-11-03 18:01:54 [info]: ✅ Manejo de errores configurado
+2025-11-03 18:01:54 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 18:01:54 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 18:01:54 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 18:01:54 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 18:01:54 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 18:01:54 [info]: 📝 Ambiente: development
+2025-11-03 18:01:54 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 18:01:54 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 18:01:54 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 18:02:49 [info]: ✅ Middlewares inicializados
+2025-11-03 18:02:49 [info]: ✅ Rutas inicializadas
+2025-11-03 18:02:49 [info]: ✅ Manejo de errores configurado
+2025-11-03 18:02:50 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 18:02:50 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 18:02:50 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 18:02:50 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 18:02:50 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 18:02:50 [info]: 📝 Ambiente: development
+2025-11-03 18:02:50 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 18:02:50 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 18:02:50 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 18:03:54 [info]: ✅ Middlewares inicializados
+2025-11-03 18:03:54 [info]: ✅ Rutas inicializadas
+2025-11-03 18:03:54 [info]: ✅ Manejo de errores configurado
+2025-11-03 18:03:55 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 18:03:55 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 18:03:55 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 18:03:55 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 18:03:55 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 18:03:55 [info]: 📝 Ambiente: development
+2025-11-03 18:03:55 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 18:03:55 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 18:03:55 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 18:03:57 [info]: ✅ Middlewares inicializados
+2025-11-03 18:03:57 [info]: ✅ Rutas inicializadas
+2025-11-03 18:03:57 [info]: ✅ Manejo de errores configurado
+2025-11-03 18:03:58 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 18:03:58 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 18:03:58 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 18:03:58 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 18:03:58 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 18:03:58 [info]: 📝 Ambiente: development
+2025-11-03 18:03:58 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 18:03:58 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 18:03:58 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 18:04:08 [info]: ✅ Middlewares inicializados
+2025-11-03 18:04:08 [info]: ✅ Rutas inicializadas
+2025-11-03 18:04:08 [info]: ✅ Manejo de errores configurado
+2025-11-03 18:04:09 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 18:04:09 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 18:04:09 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 18:04:09 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 18:04:09 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 18:04:09 [info]: 📝 Ambiente: development
+2025-11-03 18:04:09 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 18:04:09 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 18:04:09 [info]: ⏰ Jobs automáticos: Activos
+2025-11-03 18:33:58 [info]: ✅ Middlewares inicializados
+2025-11-03 18:33:58 [info]: ✅ Rutas inicializadas
+2025-11-03 18:33:58 [info]: ✅ Manejo de errores configurado
+2025-11-03 18:33:59 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-03 18:33:59 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-03 18:33:59 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-03 18:33:59 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-03 18:33:59 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-03 18:33:59 [info]: 📝 Ambiente: development
+2025-11-03 18:33:59 [info]: 🔗 API: http://localhost:3000/api
+2025-11-03 18:33:59 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-03 18:33:59 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 08:44:37 [info]: ✅ Middlewares inicializados
+2025-11-04 08:44:37 [info]: ✅ Rutas inicializadas
+2025-11-04 08:44:37 [info]: ✅ Manejo de errores configurado
+2025-11-04 08:44:37 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 08:44:37 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 08:44:37 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 08:44:37 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 08:44:37 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 08:44:37 [info]: 📝 Ambiente: development
+2025-11-04 08:44:37 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 08:44:37 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 08:44:37 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 08:51:35 [info]: 🔐 Intento de login: admin@we.com
+2025-11-04 08:51:36 [error]: ❌ Error en login: Credenciales inválidas
+2025-11-04 08:51:36 [error]: AppError: Credenciales inválidas
+2025-11-04 08:51:49 [info]: 🔐 Intento de login: admin@we.com
+2025-11-04 08:51:49 [error]: ❌ Error en login: Credenciales inválidas
+2025-11-04 08:51:49 [error]: AppError: Credenciales inválidas
+2025-11-04 08:51:58 [warn]: Errores de validación:
+2025-11-04 08:51:58 [error]: AppError: Errores de validación
+2025-11-04 08:58:11 [info]: ✅ Middlewares inicializados
+2025-11-04 08:58:11 [info]: ✅ Rutas inicializadas
+2025-11-04 08:58:11 [info]: ✅ Manejo de errores configurado
+2025-11-04 08:58:12 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 08:58:12 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 08:58:12 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 08:58:12 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 08:58:12 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 08:58:12 [info]: 📝 Ambiente: development
+2025-11-04 08:58:12 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 08:58:12 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 08:58:12 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 08:58:21 [error]: AppError: Errores de validación
+2025-11-04 09:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-04 09:00:00 [error]: Error: Unknown column 'a.slack_channel_id' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at SlaAlertJob.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at SlaAlertJob.getTicketsProximosVencerRespuesta (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:77:34)
+    at SlaAlertJob.checkSlaAlerts (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:35:51)
+    at Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:385:18)
+    at Task.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\task.js:17:25)
+    at ScheduledTask.now (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\scheduled-task.js:38:33)
+    at Scheduler.<anonymous> (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\scheduled-task.js:25:18)
+    at Scheduler.emit (node:events:508:28)
+    at Scheduler.emit (node:domain:489:12)
+2025-11-04 09:08:35 [info]: ✅ Middlewares inicializados
+2025-11-04 09:08:35 [info]: ✅ Rutas inicializadas
+2025-11-04 09:08:35 [info]: ✅ Manejo de errores configurado
+2025-11-04 09:08:35 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 09:08:35 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 09:08:35 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 09:08:35 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 09:08:35 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 09:08:35 [info]: 📝 Ambiente: development
+2025-11-04 09:08:35 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 09:08:35 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 09:08:35 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 09:13:53 [info]: 🔐 Intento de login: admin@we.com
+2025-11-04 09:13:54 [error]: ❌ Error al guardar refresh token: Unknown column 'expira_en' in 'field list'
+2025-11-04 09:13:54 [error]: ❌ Error en login: Error al guardar token
+2025-11-04 09:13:54 [error]: AppError: Error al guardar token
+2025-11-04 09:19:25 [info]: 🔐 Intento de login: admin@we.com
+2025-11-04 09:19:26 [error]: ❌ Error al guardar refresh token: Field 'token_hash' doesn't have a default value
+2025-11-04 09:19:26 [error]: ❌ Error en login: Error al guardar token
+2025-11-04 09:19:26 [error]: AppError: Error al guardar token
+2025-11-04 10:45:52 [info]: ✅ Middlewares inicializados
+2025-11-04 10:45:52 [info]: ✅ Rutas inicializadas
+2025-11-04 10:45:52 [info]: ✅ Manejo de errores configurado
+2025-11-04 10:45:52 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 10:45:52 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 10:45:52 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 10:45:52 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 10:45:52 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 10:45:52 [info]: 📝 Ambiente: development
+2025-11-04 10:45:52 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 10:45:52 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 10:45:52 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 10:46:05 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 10:46:05 [error]: Error: Field 'expira_en' doesn't have a default value
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at UserRepository.execute (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:41:38)
+    at UserRepository.saveRefreshToken (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\UserRepository.ts:232:18)
+    at AuthService.login (C:\laragon\www\SistemaIncidencias\Backend\src\services\auth\AuthService.ts:43:31)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AuthController.login (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\AuthController.ts:31:22)
+2025-11-04 10:46:05 [error]: ❌ Error en login: Error al guardar token
+2025-11-04 10:46:05 [error]: AppError: Error al guardar token
+2025-11-04 10:47:25 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 10:47:26 [error]: Error: Field 'expira_en' doesn't have a default value
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at UserRepository.execute (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:41:38)
+    at UserRepository.saveRefreshToken (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\UserRepository.ts:232:18)
+    at AuthService.login (C:\laragon\www\SistemaIncidencias\Backend\src\services\auth\AuthService.ts:43:31)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AuthController.login (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\AuthController.ts:31:22)
+2025-11-04 10:47:26 [error]: ❌ Error en login: Error al guardar token
+2025-11-04 10:47:26 [error]: AppError: Error al guardar token
+2025-11-04 11:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-04 11:00:00 [error]: Error: Unknown column 'ss.fecha_primera_respuesta' in 'where clause'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at SlaAlertJob.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at SlaAlertJob.getTicketsProximosVencerRespuesta (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:77:34)
+    at SlaAlertJob.checkSlaAlerts (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:35:51)
+    at Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:384:18)
+    at Task.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\task.js:17:25)
+    at ScheduledTask.now (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\scheduled-task.js:38:33)
+    at Scheduler.<anonymous> (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\scheduled-task.js:25:18)
+    at Scheduler.emit (node:events:508:28)
+    at Scheduler.emit (node:domain:489:12)
+2025-11-04 11:28:13 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 11:28:13 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-04 11:28:13 [info]: ✅ Login exitoso: admin@we.com
+2025-11-04 12:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-04 12:00:00 [error]: Error: Unknown column 'ss.fecha_primera_respuesta' in 'where clause'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at SlaAlertJob.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at SlaAlertJob.getTicketsProximosVencerRespuesta (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:77:34)
+    at SlaAlertJob.checkSlaAlerts (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:35:51)
+    at Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:384:18)
+    at Task.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\task.js:17:25)
+    at ScheduledTask.now (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\scheduled-task.js:38:33)
+    at Scheduler.<anonymous> (C:\laragon\www\SistemaIncidencias\Backend\node_modules\node-cron\src\scheduled-task.js:25:18)
+    at Scheduler.emit (node:events:508:28)
+    at Scheduler.emit (node:domain:489:12)
+2025-11-04 12:38:25 [info]: ✅ Middlewares inicializados
+2025-11-04 12:38:25 [info]: ✅ Rutas inicializadas
+2025-11-04 12:38:25 [info]: ✅ Manejo de errores configurado
+2025-11-04 12:38:25 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 12:38:25 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 12:38:25 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 12:38:25 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 12:38:25 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 12:38:25 [info]: 📝 Ambiente: development
+2025-11-04 12:38:25 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 12:38:25 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 12:38:25 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 12:39:28 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 12:39:29 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-04 12:39:29 [info]: ✅ Login exitoso: admin@we.com
+2025-11-04 15:47:25 [info]: ✅ Middlewares inicializados
+2025-11-04 15:47:25 [info]: ✅ Rutas inicializadas
+2025-11-04 15:47:25 [info]: ✅ Manejo de errores configurado
+2025-11-04 15:47:25 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 15:47:25 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 15:47:25 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 15:47:25 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 15:47:25 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 15:47:25 [info]: 📝 Ambiente: development
+2025-11-04 15:47:25 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 15:47:25 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 15:47:25 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 16:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-04 16:00:01 [error]: Error: Unknown column 'a.slack_channel_id' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at SlaAlertJob.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at SlaAlertJob.getTicketsProximosVencerResolucion (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:103:34)
+    at SlaAlertJob.checkSlaAlerts (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:38:52)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:363:7)
+2025-11-04 16:02:59 [info]: ✅ Middlewares inicializados
+2025-11-04 16:02:59 [info]: ✅ Rutas inicializadas
+2025-11-04 16:02:59 [info]: ✅ Manejo de errores configurado
+2025-11-04 16:02:59 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 16:02:59 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 16:02:59 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 16:02:59 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 16:02:59 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 16:02:59 [info]: 📝 Ambiente: development
+2025-11-04 16:02:59 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 16:02:59 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 16:02:59 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 16:03:10 [info]: ✅ Middlewares inicializados
+2025-11-04 16:03:10 [info]: ✅ Rutas inicializadas
+2025-11-04 16:03:10 [info]: ✅ Manejo de errores configurado
+2025-11-04 16:03:10 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 16:03:10 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 16:03:10 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 16:03:10 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 16:03:10 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 16:03:10 [info]: 📝 Ambiente: development
+2025-11-04 16:03:10 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 16:03:10 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 16:03:10 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 16:30:35 [error]: AppError: Token inválido
+2025-11-04 16:34:20 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 16:34:20 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-04 16:34:20 [info]: ✅ Login exitoso: admin@we.com
+2025-11-04 16:34:41 [error]: AppError: Token inválido
+2025-11-04 16:34:56 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 16:34:56 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-04 16:34:56 [info]: ✅ Login exitoso: admin@we.com
+2025-11-04 16:34:58 [error]: AppError: Token inválido
+2025-11-04 16:45:03 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 16:45:04 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-04 16:45:04 [info]: ✅ Login exitoso: admin@we.com
+2025-11-04 16:45:05 [info]: 📊 Obteniendo dashboard
+2025-11-04 16:50:05 [info]: 📊 Obteniendo dashboard
+2025-11-04 16:54:16 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 16:54:17 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-04 16:54:17 [info]: ✅ Login exitoso: admin@we.com
+2025-11-04 16:54:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 16:59:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-04 17:00:00 [error]: Error: Unknown column 'ss.fecha_resolucion' in 'where clause'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at SlaAlertJob.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at SlaAlertJob.getTicketsProximosVencerResolucion (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:103:34)
+    at SlaAlertJob.checkSlaAlerts (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:38:52)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:362:7)
+2025-11-04 17:04:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:09:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:14:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:19:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:24:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:24:34 [info]: ✅ Middlewares inicializados
+2025-11-04 17:24:34 [info]: ✅ Rutas inicializadas
+2025-11-04 17:24:34 [info]: ✅ Manejo de errores configurado
+2025-11-04 17:24:34 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 17:24:34 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 17:24:34 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 17:24:34 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 17:24:34 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 17:24:34 [info]: 📝 Ambiente: development
+2025-11-04 17:24:34 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 17:24:34 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 17:24:34 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 17:29:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:34:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:39:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:44:18 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:44:23 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:44:24 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:46:01 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:46:03 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:46:04 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:48:55 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:53:55 [info]: 📊 Obteniendo dashboard
+2025-11-04 17:58:52 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-04 18:00:00 [error]: Error: Unknown column 'a.slack_channel_id' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at SlaAlertJob.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at SlaAlertJob.getTicketsVencidos (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:150:34)
+    at SlaAlertJob.checkSlaAlerts (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:41:42)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\slaAlert.job.ts:362:7)
+2025-11-04 18:04:32 [info]: ✅ Middlewares inicializados
+2025-11-04 18:04:32 [info]: ✅ Rutas inicializadas
+2025-11-04 18:04:32 [info]: ✅ Manejo de errores configurado
+2025-11-04 18:04:32 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-04 18:04:32 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-04 18:04:32 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-04 18:04:32 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-04 18:04:32 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-04 18:04:32 [info]: 📝 Ambiente: development
+2025-11-04 18:04:32 [info]: 🔗 API: http://localhost:3000/api
+2025-11-04 18:04:32 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-04 18:04:32 [info]: ⏰ Jobs automáticos: Activos
+2025-11-04 18:06:29 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-04 18:06:30 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-04 18:06:30 [info]: ✅ Login exitoso: admin@we.com
+2025-11-04 18:06:31 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:11:31 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:16:31 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:21:31 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:26:31 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:31:31 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:36:31 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:41:31 [info]: 📊 Obteniendo dashboard
+2025-11-04 18:46:31 [info]: 📊 Obteniendo dashboard
+2025-11-05 19:05:48 [info]: ✅ Middlewares inicializados
+2025-11-05 19:05:48 [info]: ✅ Rutas inicializadas
+2025-11-05 19:05:48 [info]: ✅ Manejo de errores configurado
+2025-11-05 19:05:48 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-05 19:05:48 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-05 19:05:48 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-05 19:05:48 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-05 19:05:48 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-05 19:05:48 [info]: 📝 Ambiente: development
+2025-11-05 19:05:48 [info]: 🔗 API: http://localhost:3000/api
+2025-11-05 19:05:48 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-05 19:05:48 [info]: ⏰ Jobs automáticos: Activos
+2025-11-05 19:06:00 [error]: AppError: Token inválido
+2025-11-05 19:08:09 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-05 19:08:10 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-05 19:08:10 [info]: ✅ Login exitoso: admin@we.com
+2025-11-05 19:08:11 [info]: 📊 Obteniendo dashboard
+2025-11-06 08:19:36 [info]: ✅ Middlewares inicializados
+2025-11-06 08:19:36 [info]: ✅ Rutas inicializadas
+2025-11-06 08:19:36 [info]: ✅ Manejo de errores configurado
+2025-11-06 08:19:36 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 08:19:36 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 08:19:36 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 08:19:36 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 08:19:36 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 08:19:36 [info]: 📝 Ambiente: development
+2025-11-06 08:19:36 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 08:19:36 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 08:19:36 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 08:43:33 [info]: ✅ Middlewares inicializados
+2025-11-06 08:43:33 [info]: ✅ Rutas inicializadas
+2025-11-06 08:43:33 [info]: ✅ Manejo de errores configurado
+2025-11-06 08:43:33 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 08:43:33 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 08:43:33 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 08:43:33 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 08:43:33 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 08:43:33 [info]: 📝 Ambiente: development
+2025-11-06 08:43:33 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 08:43:33 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 08:43:33 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 08:43:56 [info]: 🔐 Intento de login por documento desde IP: ::1
+2025-11-06 08:43:56 [error]: ❌ Error en login por documento: Documento no registrado
+2025-11-06 08:43:56 [error]: AppError: Documento no registrado
+2025-11-06 09:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 09:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 09:00:37 [info]: 🔐 Intento de login por documento desde IP: ::1
+2025-11-06 09:00:37 [info]: ✅ Refresh token guardado para usuario: 2
+2025-11-06 09:00:37 [info]: ✅ Login exitoso por documento
+2025-11-06 10:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 10:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 11:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 11:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 11:08:49 [info]: ✅ Middlewares inicializados
+2025-11-06 11:08:49 [info]: ✅ Rutas inicializadas
+2025-11-06 11:08:49 [info]: ✅ Manejo de errores configurado
+2025-11-06 11:08:49 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 11:08:49 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 11:08:49 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 11:08:49 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 11:08:49 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 11:08:49 [info]: 📝 Ambiente: development
+2025-11-06 11:08:49 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 11:08:49 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 11:08:49 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 11:09:59 [info]: ✅ Middlewares inicializados
+2025-11-06 11:09:59 [info]: ✅ Rutas inicializadas
+2025-11-06 11:09:59 [info]: ✅ Manejo de errores configurado
+2025-11-06 11:09:59 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 11:09:59 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 11:09:59 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 11:10:00 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 11:10:00 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 11:10:00 [info]: 📝 Ambiente: development
+2025-11-06 11:10:00 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 11:10:00 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 11:10:00 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 11:11:00 [info]: ✅ Middlewares inicializados
+2025-11-06 11:11:00 [info]: ✅ Rutas inicializadas
+2025-11-06 11:11:00 [info]: ✅ Manejo de errores configurado
+2025-11-06 11:11:00 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 11:11:00 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 11:11:00 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 11:11:00 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 11:11:00 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 11:11:00 [info]: 📝 Ambiente: development
+2025-11-06 11:11:00 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 11:11:00 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 11:11:00 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 11:11:58 [info]: ✅ Middlewares inicializados
+2025-11-06 11:11:58 [info]: ✅ Rutas inicializadas
+2025-11-06 11:11:58 [info]: ✅ Manejo de errores configurado
+2025-11-06 11:11:58 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 11:11:58 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 11:11:58 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 11:11:58 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 11:11:58 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 11:11:58 [info]: 📝 Ambiente: development
+2025-11-06 11:11:58 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 11:11:58 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 11:11:58 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 11:22:58 [info]: ✅ Middlewares inicializados
+2025-11-06 11:22:58 [info]: ✅ Rutas inicializadas
+2025-11-06 11:22:58 [info]: ✅ Manejo de errores configurado
+2025-11-06 11:22:58 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 11:22:58 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 11:22:58 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 11:22:58 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 11:22:58 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 11:22:58 [info]: 📝 Ambiente: development
+2025-11-06 11:22:58 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 11:22:58 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 11:22:58 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 11:46:13 [error]: AppError: Token no proporcionado
+2025-11-06 12:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 12:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 13:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 13:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 14:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 14:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 14:58:59 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:00 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:01 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:01 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:02 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:02 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:02 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:03 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:03 [error]: AppError: Token no proporcionado
+2025-11-06 14:59:07 [error]: AppError: Token no proporcionado
+2025-11-06 15:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 15:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 15:12:16 [info]: ✅ Middlewares inicializados
+2025-11-06 15:12:16 [info]: ✅ Rutas inicializadas
+2025-11-06 15:12:16 [info]: ✅ Manejo de errores configurado
+2025-11-06 15:12:16 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 15:12:16 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 15:12:16 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 15:12:16 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 15:12:16 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 15:12:16 [info]: 📝 Ambiente: development
+2025-11-06 15:12:16 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 15:12:16 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 15:12:16 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 15:22:47 [info]: 📄 Intento de login con documento: 75858170
+2025-11-06 15:22:47 [info]: ✅ Refresh token guardado para usuario: 2
+2025-11-06 15:22:47 [info]: ✅ Login exitoso con documento: 75858170 - Usuario: Usuario Oficina
+2025-11-06 15:22:48 [info]: 📊 Obteniendo dashboard para usuario: 2
+2025-11-06 15:22:48 [error]: ❌ Error en getDashboard: Unknown column 'et.tipo' in 'field list'
+2025-11-06 15:22:48 [error]: Error: Unknown column 'et.tipo' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at BaseRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at BaseRepository.queryOne (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:36:31)
+    at UserPortalController.getDashboard (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\UserPortalController.ts:32:43)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:346:12)
+2025-11-06 15:25:57 [info]: 📄 Intento de login con documento: 75858170
+2025-11-06 15:25:57 [info]: ✅ Refresh token guardado para usuario: 2
+2025-11-06 15:25:57 [info]: ✅ Login exitoso con documento: 75858170 - Usuario: Usuario Oficina
+2025-11-06 15:25:58 [info]: 📊 Obteniendo dashboard para usuario: 2
+2025-11-06 15:25:58 [error]: ❌ Error en getDashboard: Unknown column 'et.tipo' in 'field list'
+2025-11-06 15:25:58 [error]: Error: Unknown column 'et.tipo' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at BaseRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at BaseRepository.queryOne (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:36:31)
+    at UserPortalController.getDashboard (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\UserPortalController.ts:32:43)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:346:12)
+2025-11-06 15:26:57 [info]: 📄 Intento de login con documento: 75858170
+2025-11-06 15:26:57 [info]: ✅ Refresh token guardado para usuario: 2
+2025-11-06 15:26:57 [info]: ✅ Login exitoso con documento: 75858170 - Usuario: Usuario Oficina
+2025-11-06 15:26:58 [info]: 📊 Obteniendo dashboard para usuario: 2
+2025-11-06 15:26:58 [error]: ❌ Error en getDashboard: Unknown column 'et.tipo' in 'field list'
+2025-11-06 15:26:58 [error]: Error: Unknown column 'et.tipo' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at BaseRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at BaseRepository.queryOne (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:36:31)
+    at UserPortalController.getDashboard (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\UserPortalController.ts:32:43)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:346:12)
+2025-11-06 15:31:19 [info]: 📄 Intento de login con documento: 75858170
+2025-11-06 15:31:19 [info]: ✅ Refresh token guardado para usuario: 2
+2025-11-06 15:31:19 [info]: ✅ Login exitoso con documento: 75858170 - Usuario: Usuario Oficina
+2025-11-06 15:31:19 [info]: 📊 Obteniendo dashboard para usuario: 2
+2025-11-06 15:31:19 [error]: ❌ Error en getDashboard: Unknown column 'et.tipo' in 'field list'
+2025-11-06 15:31:19 [error]: Error: Unknown column 'et.tipo' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at BaseRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at BaseRepository.queryOne (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:36:31)
+    at UserPortalController.getDashboard (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\UserPortalController.ts:32:43)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:346:12)
+2025-11-06 15:57:05 [info]: ✅ Middlewares inicializados
+2025-11-06 15:57:05 [info]: ✅ Rutas inicializadas
+2025-11-06 15:57:05 [info]: ✅ Manejo de errores configurado
+2025-11-06 15:57:05 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 15:57:05 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 15:57:05 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 15:57:05 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 15:57:05 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 15:57:05 [info]: 📝 Ambiente: development
+2025-11-06 15:57:05 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 15:57:05 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 15:57:05 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 15:57:11 [info]: 📄 Intento de login con documento: 75858170
+2025-11-06 15:57:11 [info]: ✅ Refresh token guardado para usuario: 2
+2025-11-06 15:57:11 [info]: ✅ Login exitoso con documento: 75858170 - Usuario: Usuario Oficina
+2025-11-06 15:57:12 [info]: 📊 Obteniendo dashboard para usuario: 2
+2025-11-06 15:57:12 [error]: ❌ Error en getDashboard: Unknown column 'et.tipo' in 'field list'
+2025-11-06 15:57:12 [error]: Error: Unknown column 'et.tipo' in 'field list'
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at BaseRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at BaseRepository.queryOne (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:36:31)
+    at UserPortalController.getDashboard (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\UserPortalController.ts:32:43)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+    at router.process_params (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:346:12)
+2025-11-06 15:58:12 [info]: ✅ Middlewares inicializados
+2025-11-06 15:58:12 [info]: ✅ Rutas inicializadas
+2025-11-06 15:58:12 [info]: ✅ Manejo de errores configurado
+2025-11-06 15:58:12 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 15:58:12 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 15:58:12 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 15:58:12 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 15:58:12 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 15:58:12 [info]: 📝 Ambiente: development
+2025-11-06 15:58:12 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 15:58:12 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 15:58:12 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 16:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 16:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 16:17:24 [info]: ✅ Middlewares inicializados
+2025-11-06 16:17:24 [info]: ✅ Rutas inicializadas
+2025-11-06 16:17:24 [info]: ✅ Manejo de errores configurado
+2025-11-06 16:17:25 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 16:17:25 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 16:17:25 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 16:17:25 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 16:17:25 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 16:17:25 [info]: 📝 Ambiente: development
+2025-11-06 16:17:25 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 16:17:25 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 16:17:25 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 16:24:01 [info]: 🔐 Intento de login: admin@we.com desde IP: ::1
+2025-11-06 16:24:01 [info]: ✅ Refresh token guardado para usuario: 1
+2025-11-06 16:24:01 [info]: ✅ Login exitoso: admin@we.com
+2025-11-06 16:24:03 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:29:03 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:32:53 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:32:53 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:32:56 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:33:00 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:33:05 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:34:54 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:35:14 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:35:14 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:35:15 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:35:15 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:36:49 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:36:51 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:36:56 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:40:15 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:40:15 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:42:08 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:42:08 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:42:20 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:42:20 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:47:21 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:47:21 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:51:52 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:51:52 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:52:17 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:52:17 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:52:19 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:52:19 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:52:23 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:52:23 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:56:01 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:56:01 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:57:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 16:57:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 17:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 17:02:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:02:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:07:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:07:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:12:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:12:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:16:11 [info]: ✅ Middlewares inicializados
+2025-11-06 17:16:11 [info]: ✅ Rutas inicializadas
+2025-11-06 17:16:11 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:16:12 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:16:12 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:16:12 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:16:12 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:16:12 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:16:12 [info]: 📝 Ambiente: development
+2025-11-06 17:16:12 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:16:12 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:16:12 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:16:26 [info]: ✅ Middlewares inicializados
+2025-11-06 17:16:26 [info]: ✅ Rutas inicializadas
+2025-11-06 17:16:26 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:16:26 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:16:26 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:16:26 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:16:26 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:16:26 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:16:26 [info]: 📝 Ambiente: development
+2025-11-06 17:16:26 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:16:26 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:16:26 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:17:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:17:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:19:58 [info]: ✅ Middlewares inicializados
+2025-11-06 17:19:58 [info]: ✅ Rutas inicializadas
+2025-11-06 17:19:58 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:19:59 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:19:59 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:19:59 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:19:59 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:19:59 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:19:59 [info]: 📝 Ambiente: development
+2025-11-06 17:19:59 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:19:59 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:19:59 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:20:41 [info]: ✅ Middlewares inicializados
+2025-11-06 17:20:41 [info]: ✅ Rutas inicializadas
+2025-11-06 17:20:41 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:20:41 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:20:41 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:20:41 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:20:41 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:20:41 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:20:41 [info]: 📝 Ambiente: development
+2025-11-06 17:20:41 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:20:41 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:20:41 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:22:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:22:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:25:18 [info]: ✅ Middlewares inicializados
+2025-11-06 17:25:18 [info]: ✅ Rutas inicializadas
+2025-11-06 17:25:18 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:25:18 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:25:18 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:25:18 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:25:18 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:25:18 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:25:18 [info]: 📝 Ambiente: development
+2025-11-06 17:25:18 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:25:18 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:25:18 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:26:19 [info]: ✅ Middlewares inicializados
+2025-11-06 17:26:19 [info]: ✅ Rutas inicializadas
+2025-11-06 17:26:19 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:26:20 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:26:20 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:26:20 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:26:20 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:26:20 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:26:20 [info]: 📝 Ambiente: development
+2025-11-06 17:26:20 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:26:20 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:26:20 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:26:36 [info]: ✅ Middlewares inicializados
+2025-11-06 17:26:36 [info]: ✅ Rutas inicializadas
+2025-11-06 17:26:36 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:26:36 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:26:36 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:26:36 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:26:36 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:26:36 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:26:36 [info]: 📝 Ambiente: development
+2025-11-06 17:26:36 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:26:36 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:26:36 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:26:48 [info]: ✅ Middlewares inicializados
+2025-11-06 17:26:48 [info]: ✅ Rutas inicializadas
+2025-11-06 17:26:48 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:26:48 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:26:48 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:26:48 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:26:48 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:26:48 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:26:48 [info]: 📝 Ambiente: development
+2025-11-06 17:26:48 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:26:49 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:26:49 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:27:06 [info]: ✅ Middlewares inicializados
+2025-11-06 17:27:06 [info]: ✅ Rutas inicializadas
+2025-11-06 17:27:06 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:27:06 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:27:06 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:27:06 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:27:06 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:27:06 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:27:06 [info]: 📝 Ambiente: development
+2025-11-06 17:27:06 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:27:06 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:27:06 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:27:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:27:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:28:47 [info]: ✅ Middlewares inicializados
+2025-11-06 17:28:47 [info]: ✅ Rutas inicializadas
+2025-11-06 17:28:47 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:28:48 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:28:48 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:28:48 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:28:48 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:28:48 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:28:48 [info]: 📝 Ambiente: development
+2025-11-06 17:28:48 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:28:48 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:28:48 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:28:54 [info]: ✅ Middlewares inicializados
+2025-11-06 17:28:54 [info]: ✅ Rutas inicializadas
+2025-11-06 17:28:54 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:28:54 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:28:54 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:28:54 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:28:54 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:28:54 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:28:54 [info]: 📝 Ambiente: development
+2025-11-06 17:28:54 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:28:54 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:28:54 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:30:34 [info]: ✅ Middlewares inicializados
+2025-11-06 17:30:34 [info]: ✅ Rutas inicializadas
+2025-11-06 17:30:34 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:30:35 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:30:35 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:30:35 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:30:35 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:30:35 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:30:35 [info]: 📝 Ambiente: development
+2025-11-06 17:30:35 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:30:35 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:30:35 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:31:12 [info]: ✅ Middlewares inicializados
+2025-11-06 17:31:12 [info]: ✅ Rutas inicializadas
+2025-11-06 17:31:12 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:31:12 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:31:12 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:31:12 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:31:12 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:31:12 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:31:12 [info]: 📝 Ambiente: development
+2025-11-06 17:31:12 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:31:12 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:31:12 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:31:45 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:31:45 [error]: ❌ Error obteniendo notificaciones: Incorrect arguments to mysqld_stmt_execute
+2025-11-06 17:31:45 [error]: Error: Incorrect arguments to mysqld_stmt_execute
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at NotificationRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:30:40)
+    at NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:46)
+    at NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:60)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+2025-11-06 17:32:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:32:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:33:45 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:33:45 [error]: ❌ Error obteniendo notificaciones: Incorrect arguments to mysqld_stmt_execute
+2025-11-06 17:33:45 [error]: Error: Incorrect arguments to mysqld_stmt_execute
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at NotificationRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:30:40)
+    at NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:46)
+    at NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:60)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+2025-11-06 17:34:04 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:34:04 [error]: ❌ Error obteniendo notificaciones: Incorrect arguments to mysqld_stmt_execute
+2025-11-06 17:34:04 [error]: Error: Incorrect arguments to mysqld_stmt_execute
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at NotificationRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:30:40)
+    at NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:46)
+    at NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:60)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+2025-11-06 17:34:07 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:34:07 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:34:07 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:34:07 [error]: ❌ Error obteniendo notificaciones: Incorrect arguments to mysqld_stmt_execute
+2025-11-06 17:34:07 [error]: Error: Incorrect arguments to mysqld_stmt_execute
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at NotificationRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:30:40)
+    at NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:46)
+    at NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:60)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+2025-11-06 17:34:33 [info]: ✅ Middlewares inicializados
+2025-11-06 17:34:33 [info]: ✅ Rutas inicializadas
+2025-11-06 17:34:33 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:34:33 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:34:33 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:34:33 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:34:33 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:34:33 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:34:33 [info]: 📝 Ambiente: development
+2025-11-06 17:34:33 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:34:33 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:34:33 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:36:33 [info]: ✅ Middlewares inicializados
+2025-11-06 17:36:33 [info]: ✅ Rutas inicializadas
+2025-11-06 17:36:33 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:36:33 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:36:33 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:36:33 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:36:33 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:36:33 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:36:33 [info]: 📝 Ambiente: development
+2025-11-06 17:36:33 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:36:33 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:36:33 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:36:42 [info]: ✅ Middlewares inicializados
+2025-11-06 17:36:42 [info]: ✅ Rutas inicializadas
+2025-11-06 17:36:42 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:36:42 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:36:42 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:36:42 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:36:42 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:36:42 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:36:42 [info]: 📝 Ambiente: development
+2025-11-06 17:36:42 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:36:42 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:36:42 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:36:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:36:45 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:36:46 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:36:46 [error]: ❌ Error obteniendo notificaciones: Incorrect arguments to mysqld_stmt_execute
+2025-11-06 17:36:46 [error]: Error: Incorrect arguments to mysqld_stmt_execute
+    at PromisePool.execute (C:\laragon\www\SistemaIncidencias\Backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at NotificationRepository.query (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\base\BaseRepository.ts:29:22)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:37:40)
+    at NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:46)
+    at NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:60)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\laragon\www\SistemaIncidencias\Backend\node_modules\express\lib\router\index.js:284:15
+2025-11-06 17:38:23 [info]: ✅ Middlewares inicializados
+2025-11-06 17:38:23 [info]: ✅ Rutas inicializadas
+2025-11-06 17:38:23 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:38:24 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:38:24 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:38:24 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:38:24 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:38:24 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:38:24 [info]: 📝 Ambiente: development
+2025-11-06 17:38:24 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:38:24 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:38:24 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:38:29 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:38:29 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:38:30 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:39:18 [info]: ✅ Middlewares inicializados
+2025-11-06 17:39:18 [info]: ✅ Rutas inicializadas
+2025-11-06 17:39:18 [info]: ✅ Manejo de errores configurado
+2025-11-06 17:39:18 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 17:39:18 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 17:39:18 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 17:39:18 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 17:39:18 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 17:39:18 [info]: 📝 Ambiente: development
+2025-11-06 17:39:18 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 17:39:18 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 17:39:18 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 17:39:19 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:40:29 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:42:29 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:43:29 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:43:29 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:44:29 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:46:29 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:48:29 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:48:29 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:48:29 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:50:29 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:50:54 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:50:54 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:50:55 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:50:55 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:51:31 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:51:31 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:51:32 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 17:56:32 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:56:32 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:57:36 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:57:36 [info]: 📊 Obteniendo dashboard
+2025-11-06 17:57:37 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-06 18:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-06 18:00:08 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:00:09 [info]: ✅ Marcando notificación 2 como leída
+2025-11-06 18:00:11 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:00:12 [info]: ✅ Marcando notificación 1 como leída
+2025-11-06 18:00:13 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:01:44 [info]: ✅ Middlewares inicializados
+2025-11-06 18:01:44 [info]: ✅ Rutas inicializadas
+2025-11-06 18:01:44 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:01:44 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:01:44 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:01:44 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:01:44 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:01:44 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:01:44 [info]: 📝 Ambiente: development
+2025-11-06 18:01:44 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:01:44 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:01:44 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 18:02:37 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:02:37 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:04:32 [info]: ✅ Middlewares inicializados
+2025-11-06 18:04:32 [info]: ✅ Rutas inicializadas
+2025-11-06 18:04:32 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:04:32 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:04:32 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:04:32 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:04:32 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:04:32 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:04:32 [info]: 📝 Ambiente: development
+2025-11-06 18:04:32 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:04:32 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:04:32 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 18:06:15 [info]: ✅ Middlewares inicializados
+2025-11-06 18:06:15 [info]: ✅ Rutas inicializadas
+2025-11-06 18:06:15 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:06:15 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:06:15 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:06:15 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:06:15 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:06:15 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:06:15 [info]: 📝 Ambiente: development
+2025-11-06 18:06:15 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:06:15 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:06:15 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 18:06:33 [info]: ✅ Middlewares inicializados
+2025-11-06 18:06:33 [info]: ✅ Rutas inicializadas
+2025-11-06 18:06:33 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:06:33 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:06:34 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:06:34 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:06:34 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:06:34 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:06:34 [info]: 📝 Ambiente: development
+2025-11-06 18:06:34 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:06:34 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:06:34 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 18:07:03 [info]: ✅ Middlewares inicializados
+2025-11-06 18:07:03 [info]: ✅ Rutas inicializadas
+2025-11-06 18:07:03 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:07:03 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:07:03 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:07:03 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:07:03 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:07:03 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:07:03 [info]: 📝 Ambiente: development
+2025-11-06 18:07:03 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:07:03 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:07:03 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 18:07:37 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:07:37 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:10:49 [info]: ✅ Middlewares inicializados
+2025-11-06 18:10:49 [info]: ✅ Rutas inicializadas
+2025-11-06 18:10:49 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:10:49 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:10:49 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:10:49 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:10:49 [info]: 🔔 Iniciando job de notificaciones...
+2025-11-06 18:10:49 [info]: ✅ Job de notificaciones iniciado - Se ejecuta cada 1 minuto
+2025-11-06 18:10:49 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:10:49 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:10:49 [info]: 📝 Ambiente: development
+2025-11-06 18:10:49 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:10:49 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:10:49 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 18:11:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:11:00 [info]: 📬 Procesando 1 notificaciones pendientes
+2025-11-06 18:11:00 [info]: 📤 Procesando notificación #2 - Canal: slack
+2025-11-06 18:11:01 [info]: ✅ DM enviado a usuario Slack: U09BT6Y5V47
+2025-11-06 18:11:01 [info]: ✅ Notificación #2 procesada correctamente
+2025-11-06 18:11:01 [info]: ✅ Procesamiento de notificaciones completado
+2025-11-06 18:12:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:12:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:12:36 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:12:36 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:13:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:13:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:13:30 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:14:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:14:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:15:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:15:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:16:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:16:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:17:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:17:00 [info]: 📬 Procesando 1 notificaciones pendientes
+2025-11-06 18:17:00 [info]: 📤 Procesando notificación #4 - Canal: slack
+2025-11-06 18:17:00 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at NotificationWorker.processSlackNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:97:16)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationWorker.processNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:63:9)
+    at async NotificationWorker.processPendingNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:40:9)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\notification.job.ts:17:7)
+2025-11-06 18:17:00 [error]: ❌ Error procesando notificación #4:
+2025-11-06 18:17:00 [info]: ✅ Procesamiento de notificaciones completado
+2025-11-06 18:17:00 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:17:00 [error]: ❌ Error obteniendo notificaciones: "[object Object]" is not valid JSON
+2025-11-06 18:17:00 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:66:53
+    at Array.map (<anonymous>)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:64:26)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:12)
+    at async NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:29)
+2025-11-06 18:17:03 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:17:03 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:17:04 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:17:04 [error]: ❌ Error obteniendo notificaciones: "[object Object]" is not valid JSON
+2025-11-06 18:17:04 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:66:53
+    at Array.map (<anonymous>)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:64:26)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:12)
+    at async NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:29)
+2025-11-06 18:17:35 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:17:35 [error]: ❌ Error obteniendo notificaciones: "[object Object]" is not valid JSON
+2025-11-06 18:17:35 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:66:53
+    at Array.map (<anonymous>)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:64:26)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:12)
+    at async NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:29)
+2025-11-06 18:18:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:18:00 [info]: 📬 Procesando 1 notificaciones pendientes
+2025-11-06 18:18:00 [info]: 📤 Procesando notificación #4 - Canal: slack
+2025-11-06 18:18:00 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at NotificationWorker.processSlackNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:97:16)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationWorker.processNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:63:9)
+    at async NotificationWorker.processPendingNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:40:9)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\notification.job.ts:17:7)
+2025-11-06 18:18:00 [error]: ❌ Error procesando notificación #4:
+2025-11-06 18:18:00 [info]: ✅ Procesamiento de notificaciones completado
+2025-11-06 18:19:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:19:00 [info]: 📬 Procesando 1 notificaciones pendientes
+2025-11-06 18:19:00 [info]: 📤 Procesando notificación #4 - Canal: slack
+2025-11-06 18:19:00 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at NotificationWorker.processSlackNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:97:16)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationWorker.processNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:63:9)
+    at async NotificationWorker.processPendingNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:40:9)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\notification.job.ts:17:7)
+2025-11-06 18:19:00 [error]: ❌ Error procesando notificación #4:
+2025-11-06 18:19:00 [error]: 🚨 Notificación #4 marcada como fallida después de 3 intentos
+2025-11-06 18:19:00 [info]: ✅ Procesamiento de notificaciones completado
+2025-11-06 18:19:01 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:19:01 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:19:02 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:19:02 [error]: ❌ Error obteniendo notificaciones: "[object Object]" is not valid JSON
+2025-11-06 18:19:02 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:66:53
+    at Array.map (<anonymous>)
+    at NotificationRepository.getRecentByUser (C:\laragon\www\SistemaIncidencias\Backend\src\repositories\NotificationRepository.ts:64:26)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationService.getRecentNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationService.ts:45:12)
+    at async NotificationController.getRecent (C:\laragon\www\SistemaIncidencias\Backend\src\controllers\NotificationController.ts:31:29)
+2025-11-06 18:20:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:20:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:21:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:21:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:22:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:22:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:23:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:23:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:23:23 [info]: ✅ Middlewares inicializados
+2025-11-06 18:23:23 [info]: ✅ Rutas inicializadas
+2025-11-06 18:23:23 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:23:23 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:23:23 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:23:23 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:23:23 [info]: 🔔 Iniciando job de notificaciones...
+2025-11-06 18:23:23 [info]: ✅ Job de notificaciones iniciado - Se ejecuta cada 1 minuto
+2025-11-06 18:23:23 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:23:23 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:23:23 [info]: 📝 Ambiente: development
+2025-11-06 18:23:23 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:23:23 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:23:23 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 18:24:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:24:00 [info]: 📬 Procesando 1 notificaciones pendientes
+2025-11-06 18:24:00 [info]: 📤 Procesando notificación #6 - Canal: slack
+2025-11-06 18:24:00 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at NotificationWorker.processSlackNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:97:16)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationWorker.processNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:63:9)
+    at async NotificationWorker.processPendingNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:40:9)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\notification.job.ts:17:7)
+2025-11-06 18:24:00 [error]: ❌ Error procesando notificación #6:
+2025-11-06 18:24:00 [info]: ✅ Procesamiento de notificaciones completado
+2025-11-06 18:24:02 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:24:02 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:24:29 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:24:29 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:24:30 [info]: 📬 Obteniendo notificaciones recientes para usuario 1
+2025-11-06 18:25:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:25:00 [info]: 📬 Procesando 1 notificaciones pendientes
+2025-11-06 18:25:00 [info]: 📤 Procesando notificación #6 - Canal: slack
+2025-11-06 18:25:00 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at NotificationWorker.processSlackNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:97:16)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationWorker.processNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:63:9)
+    at async NotificationWorker.processPendingNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:40:9)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\notification.job.ts:17:7)
+2025-11-06 18:25:00 [error]: ❌ Error procesando notificación #6:
+2025-11-06 18:25:00 [info]: ✅ Procesamiento de notificaciones completado
+2025-11-06 18:26:00 [info]: 🔄 Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:26:00 [info]: 📬 Procesando 1 notificaciones pendientes
+2025-11-06 18:26:00 [info]: 📤 Procesando notificación #6 - Canal: slack
+2025-11-06 18:26:00 [error]: SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at NotificationWorker.processSlackNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:97:16)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async NotificationWorker.processNotification (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:63:9)
+    at async NotificationWorker.processPendingNotifications (C:\laragon\www\SistemaIncidencias\Backend\src\services\notification\NotificationWorker.ts:40:9)
+    at async Task._execution (C:\laragon\www\SistemaIncidencias\Backend\src\jobs\notification.job.ts:17:7)
+2025-11-06 18:26:00 [error]: ❌ Error procesando notificación #6:
+2025-11-06 18:26:00 [error]: 🚨 Notificación #6 marcada como fallida después de 3 intentos
+2025-11-06 18:26:00 [info]: ✅ Procesamiento de notificaciones completado
+2025-11-06 18:27:05 [info]: ✅ Middlewares inicializados
+2025-11-06 18:27:05 [info]: ✅ Rutas inicializadas
+2025-11-06 18:27:05 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:27:06 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:27:06 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:27:06 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:27:06 [info]: 🔔 Iniciando job de notificaciones...
+2025-11-06 18:27:06 [info]: ✅ Job de notificaciones iniciado - Se ejecuta cada 1 minuto
+2025-11-06 18:27:06 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:27:06 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:27:06 [info]: 📝 Ambiente: development
+2025-11-06 18:27:06 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:27:06 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:27:06 [info]: ⏰ Jobs automáticos: Activos
+2025-11-06 18:28:00 [info]: 🔄 [6:28:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:28:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:29:00 [info]: 🔄 [6:29:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:29:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:29:30 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:29:30 [info]: 📊 Obteniendo dashboard
+2025-11-06 18:30:00 [info]: 🔄 [6:30:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:30:00 [info]: 📬 Encontradas 1 notificaciones pendientes:
+2025-11-06 18:30:00 [info]:    - ID: 7 | Canal: slack | Tipo: ticket_asignado | Intentos: 0
+2025-11-06 18:30:00 [info]: 📤 Procesando notificación #7 - Canal: slack
+2025-11-06 18:30:00 [info]:    📦 datos_adicionales ya es objeto
+2025-11-06 18:30:00 [info]:    📨 Enviando a Slack - Tipo: ticket_asignado
+2025-11-06 18:30:02 [info]: ✅ Notificación Slack enviada: Ticket asignado TKT-001
+2025-11-06 18:30:02 [info]:    ✅ Notificación enviada a Slack correctamente
+2025-11-06 18:30:02 [info]: ✅ Notificación #7 procesada correctamente
+2025-11-06 18:30:02 [info]: ✅ Procesamiento de notificaciones completado
+2025-11-06 18:31:00 [info]: 🔄 [6:31:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-06 18:31:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-06 18:32:12 [info]: ✅ Middlewares inicializados
+2025-11-06 18:32:12 [info]: ✅ Rutas inicializadas
+2025-11-06 18:32:12 [info]: ✅ Manejo de errores configurado
+2025-11-06 18:32:12 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-06 18:32:12 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-06 18:32:12 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-06 18:32:12 [info]: 🔔 Iniciando job de notificaciones...
+2025-11-06 18:32:12 [info]: ✅ Job de notificaciones iniciado - Se ejecuta cada 1 minuto
+2025-11-06 18:32:12 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-06 18:32:12 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-06 18:32:12 [info]: 📝 Ambiente: development
+2025-11-06 18:32:12 [info]: 🔗 API: http://localhost:3000/api
+2025-11-06 18:32:12 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-06 18:32:12 [info]: ⏰ Jobs automáticos: Activos
+2025-11-07 09:58:49 [info]: ✅ Middlewares inicializados
+2025-11-07 09:58:49 [info]: ✅ Rutas inicializadas
+2025-11-07 09:58:49 [info]: ✅ Manejo de errores configurado
+2025-11-07 09:58:49 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-07 09:58:49 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-07 09:58:49 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-07 09:58:49 [info]: 🔔 Iniciando job de notificaciones...
+2025-11-07 09:58:49 [info]: ✅ Job de notificaciones iniciado - Se ejecuta cada 1 minuto
+2025-11-07 09:58:49 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-07 09:58:49 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-07 09:58:49 [info]: 📝 Ambiente: development
+2025-11-07 09:58:49 [info]: 🔗 API: http://localhost:3000/api
+2025-11-07 09:58:49 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-07 09:58:49 [info]: ⏰ Jobs automáticos: Activos
+2025-11-07 09:59:01 [info]: 🔄 [9:59:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 09:59:01 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-07 10:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-07 10:00:00 [info]: 🔄 [10:00:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:00:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:01:00 [info]: 🔄 [10:01:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:01:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:02:00 [info]: 🔄 [10:02:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:02:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:03:00 [info]: 🔄 [10:03:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:03:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:04:00 [info]: 🔄 [10:04:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:04:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:05:00 [info]: 🔄 [10:05:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:05:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:06:00 [info]: 🔄 [10:06:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:06:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:07:00 [info]: 🔄 [10:07:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:07:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:08:00 [info]: 🔄 [10:08:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:08:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:09:00 [info]: 🔄 [10:09:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:09:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:10:00 [info]: 🔄 [10:10:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:10:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:11:00 [info]: 🔄 [10:11:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:11:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:12:00 [info]: 🔄 [10:12:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:12:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:13:00 [info]: 🔄 [10:13:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:13:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:14:01 [info]: 🔄 [10:14:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:14:01 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:15:00 [info]: 🔄 [10:15:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:15:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:16:00 [info]: 🔄 [10:16:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:16:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:17:00 [info]: 🔄 [10:17:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:17:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:18:00 [info]: 🔄 [10:18:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:18:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:19:00 [info]: 🔄 [10:19:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:19:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:20:00 [info]: 🔄 [10:20:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:20:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:21:00 [info]: 🔄 [10:21:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:21:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:22:00 [info]: 🔄 [10:22:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:22:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:23:00 [info]: 🔄 [10:23:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:23:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:24:00 [info]: 🔄 [10:24:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:24:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:25:00 [info]: 🔄 [10:25:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:25:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:26:00 [info]: 🔄 [10:26:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:26:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:27:00 [info]: 🔄 [10:27:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:27:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:28:00 [info]: 🔄 [10:28:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:28:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:29:00 [info]: 🔄 [10:29:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:29:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:31:00 [info]: 🔄 [10:31:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:31:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:32:00 [info]: 🔄 [10:32:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:32:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:33:00 [info]: 🔄 [10:33:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:33:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:34:00 [info]: 🔄 [10:34:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:34:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:35:00 [info]: 🔄 [10:35:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:35:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:36:00 [info]: 🔄 [10:36:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:36:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:37:00 [info]: 🔄 [10:37:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:37:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:38:00 [info]: 🔄 [10:38:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:38:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:39:00 [info]: 🔄 [10:39:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:39:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:40:00 [info]: 🔄 [10:40:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:40:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:41:00 [info]: 🔄 [10:41:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:41:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:42:00 [info]: 🔄 [10:42:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:42:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:43:00 [info]: 🔄 [10:43:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:43:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:44:00 [info]: 🔄 [10:44:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:44:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:45:00 [info]: 🔄 [10:45:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:45:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:46:00 [info]: 🔄 [10:46:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:46:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:47:00 [info]: 🔄 [10:47:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:47:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:48:00 [info]: 🔄 [10:48:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:48:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:49:00 [info]: 🔄 [10:49:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:49:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:50:00 [info]: 🔄 [10:50:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:50:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:51:00 [info]: 🔄 [10:51:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:51:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:52:00 [info]: 🔄 [10:52:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:52:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:53:00 [info]: 🔄 [10:53:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:53:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:54:00 [info]: 🔄 [10:54:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:54:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:55:00 [info]: 🔄 [10:55:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:55:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:56:00 [info]: 🔄 [10:56:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:56:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:57:00 [info]: 🔄 [10:57:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:57:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:58:00 [info]: 🔄 [10:58:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:58:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 10:59:00 [info]: 🔄 [10:59:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 10:59:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-07 11:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-07 11:00:00 [info]: 🔄 [11:00:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:00:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:01:00 [info]: 🔄 [11:01:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:01:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:02:00 [info]: 🔄 [11:02:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:02:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:03:00 [info]: 🔄 [11:03:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:03:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:04:00 [info]: 🔄 [11:04:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:04:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:05:00 [info]: 🔄 [11:05:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:05:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:06:00 [info]: 🔄 [11:06:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:06:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:07:00 [info]: 🔄 [11:07:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:07:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:08:00 [info]: 🔄 [11:08:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:08:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:09:00 [info]: 🔄 [11:09:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:09:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:10:00 [info]: 🔄 [11:10:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:10:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:11:00 [info]: 🔄 [11:11:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:11:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:12:00 [info]: 🔄 [11:12:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:12:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:13:00 [info]: 🔄 [11:13:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:13:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:14:00 [info]: 🔄 [11:14:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:14:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:15:00 [info]: 🔄 [11:15:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:15:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:16:00 [info]: 🔄 [11:16:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:16:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:17:00 [info]: 🔄 [11:17:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:17:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:18:00 [info]: 🔄 [11:18:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:18:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:19:00 [info]: 🔄 [11:19:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:19:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:21:00 [info]: 🔄 [11:21:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:21:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:22:00 [info]: 🔄 [11:22:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:22:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:23:00 [info]: 🔄 [11:23:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:23:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:24:00 [info]: 🔄 [11:24:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:24:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:25:00 [info]: 🔄 [11:25:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:25:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:26:00 [info]: 🔄 [11:26:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:26:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:27:00 [info]: 🔄 [11:27:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:27:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:28:00 [info]: 🔄 [11:28:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:28:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:29:00 [info]: 🔄 [11:29:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:29:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:30:00 [info]: 🔄 [11:30:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:30:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:31:00 [info]: 🔄 [11:31:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:31:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:32:00 [info]: 🔄 [11:32:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:32:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:33:00 [info]: 🔄 [11:33:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:33:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:34:00 [info]: 🔄 [11:34:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:34:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:35:00 [info]: 🔄 [11:35:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:35:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:36:00 [info]: 🔄 [11:36:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:36:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:37:00 [info]: 🔄 [11:37:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:37:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:38:00 [info]: 🔄 [11:38:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:38:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:39:00 [info]: 🔄 [11:39:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:39:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:40:00 [info]: 🔄 [11:40:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:40:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:41:00 [info]: 🔄 [11:41:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:41:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:42:00 [info]: 🔄 [11:42:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:42:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:43:00 [info]: 🔄 [11:43:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:43:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:44:00 [info]: 🔄 [11:44:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:44:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:45:00 [info]: 🔄 [11:45:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:45:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:46:00 [info]: 🔄 [11:46:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:46:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:47:00 [info]: 🔄 [11:47:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:47:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:48:00 [info]: 🔄 [11:48:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:48:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:49:00 [info]: 🔄 [11:49:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:49:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:50:00 [info]: 🔄 [11:50:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:50:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:51:00 [info]: 🔄 [11:51:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:51:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:52:00 [info]: 🔄 [11:52:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:52:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:53:00 [info]: 🔄 [11:53:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:53:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:54:00 [info]: 🔄 [11:54:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:54:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:55:00 [info]: 🔄 [11:55:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:55:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:56:00 [info]: 🔄 [11:56:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:56:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:57:00 [info]: 🔄 [11:57:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:57:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:58:00 [info]: 🔄 [11:58:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:58:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 11:59:00 [info]: 🔄 [11:59:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 11:59:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:00:00 [info]: 🔄 [12:00:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:00:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-07 12:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-07 12:01:00 [info]: 🔄 [12:01:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:01:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:02:00 [info]: 🔄 [12:02:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:02:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:03:00 [info]: 🔄 [12:03:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:03:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:04:00 [info]: 🔄 [12:04:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:04:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:05:00 [info]: 🔄 [12:05:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:05:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:06:00 [info]: 🔄 [12:06:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:06:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:07:00 [info]: 🔄 [12:07:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:07:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:08:00 [info]: 🔄 [12:08:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:08:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:09:00 [info]: 🔄 [12:09:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:09:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:10:00 [info]: 🔄 [12:10:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:10:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:11:00 [info]: 🔄 [12:11:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:11:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:12:00 [info]: 🔄 [12:12:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:12:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:13:00 [info]: 🔄 [12:13:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:13:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:14:00 [info]: 🔄 [12:14:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:14:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:15:00 [info]: 🔄 [12:15:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:15:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:16:00 [info]: 🔄 [12:16:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:16:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:17:00 [info]: 🔄 [12:17:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:17:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:18:00 [info]: 🔄 [12:18:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:18:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:19:00 [info]: 🔄 [12:19:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:19:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:20:00 [info]: 🔄 [12:20:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:20:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:21:00 [info]: 🔄 [12:21:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:21:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:22:00 [info]: 🔄 [12:22:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:22:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:23:00 [info]: 🔄 [12:23:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:23:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:24:00 [info]: 🔄 [12:24:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:24:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:25:00 [info]: 🔄 [12:25:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:25:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:26:00 [info]: 🔄 [12:26:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:26:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:27:00 [info]: 🔄 [12:27:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:27:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:28:00 [info]: 🔄 [12:28:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:28:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:29:00 [info]: 🔄 [12:29:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:29:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:30:00 [info]: 🔄 [12:30:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:30:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:31:00 [info]: 🔄 [12:31:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:31:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:32:00 [info]: 🔄 [12:32:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:32:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:33:00 [info]: 🔄 [12:33:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:33:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:34:00 [info]: 🔄 [12:34:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:34:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:35:00 [info]: 🔄 [12:35:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:35:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:36:00 [info]: 🔄 [12:36:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:36:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:37:00 [info]: 🔄 [12:37:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:37:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:38:00 [info]: 🔄 [12:38:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:38:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:39:00 [info]: 🔄 [12:39:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:39:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:40:00 [info]: 🔄 [12:40:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:40:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:41:00 [info]: 🔄 [12:41:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:41:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:42:00 [info]: 🔄 [12:42:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:42:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-07 12:43:00 [info]: 🔄 [12:43:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-07 12:43:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:48:47 [info]: ✅ Middlewares inicializados
+2025-11-10 14:48:47 [info]: ✅ Rutas inicializadas
+2025-11-10 14:48:47 [info]: ✅ Manejo de errores configurado
+2025-11-10 14:48:47 [info]: 🚀 Iniciando jobs automáticos...
+2025-11-10 14:48:47 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-11-10 14:48:47 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-11-10 14:48:47 [info]: 🔔 Iniciando job de notificaciones...
+2025-11-10 14:48:47 [info]: ✅ Job de notificaciones iniciado - Se ejecuta cada 1 minuto
+2025-11-10 14:48:47 [info]: ✅ Todos los jobs iniciados correctamente
+2025-11-10 14:48:47 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-11-10 14:48:47 [info]: 📝 Ambiente: development
+2025-11-10 14:48:47 [info]: 🔗 API: http://localhost:3000/api
+2025-11-10 14:48:47 [info]: ❤️  Health: http://localhost:3000/health
+2025-11-10 14:48:47 [info]: ⏰ Jobs automáticos: Activos
+2025-11-10 14:49:00 [info]: 🔄 [2:49:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:49:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:50:00 [info]: 🔄 [2:50:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:50:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:51:00 [info]: 🔄 [2:51:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:51:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:52:00 [info]: 🔄 [2:52:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:52:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:53:00 [info]: 🔄 [2:53:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:53:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:54:00 [info]: 🔄 [2:54:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:54:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:55:00 [info]: 🔄 [2:55:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:55:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:56:00 [info]: 🔄 [2:56:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:56:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:57:00 [info]: 🔄 [2:57:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:57:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:58:00 [info]: 🔄 [2:58:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:58:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 14:59:00 [info]: 🔄 [2:59:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 14:59:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:00:00 [info]: 🔄 [3:00:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:00:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:00:00 [info]: 🔔 Iniciando verificación de SLA...
+2025-11-10 15:00:00 [info]: ✅ Verificación SLA completada - Respuesta: 0, Resolución: 0, Vencidos: 0
+2025-11-10 15:01:00 [info]: 🔄 [3:01:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:01:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:02:00 [info]: 🔄 [3:02:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:02:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:04:00 [info]: 🔄 [3:04:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:04:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:05:00 [info]: 🔄 [3:05:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:05:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:06:00 [info]: 🔄 [3:06:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:06:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:07:00 [info]: 🔄 [3:07:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:07:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:08:00 [info]: 🔄 [3:08:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:08:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:09:00 [info]: 🔄 [3:09:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:09:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:10:00 [info]: 🔄 [3:10:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:10:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:11:00 [info]: 🔄 [3:11:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:11:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:12:00 [info]: 🔄 [3:12:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:12:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:13:00 [info]: 🔄 [3:13:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:13:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:14:00 [info]: 🔄 [3:14:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:14:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:15:00 [info]: 🔄 [3:15:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:15:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:16:00 [info]: 🔄 [3:16:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:16:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:17:00 [info]: 🔄 [3:17:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:17:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:18:00 [info]: 🔄 [3:18:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:18:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:19:00 [info]: 🔄 [3:19:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:19:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:20:00 [info]: 🔄 [3:20:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:20:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:21:00 [info]: 🔄 [3:21:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:21:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:22:00 [info]: 🔄 [3:22:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:22:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:23:00 [info]: 🔄 [3:23:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:23:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:24:00 [info]: 🔄 [3:24:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:24:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:25:00 [info]: 🔄 [3:25:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:25:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:26:00 [info]: 🔄 [3:26:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:26:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:27:00 [info]: 🔄 [3:27:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:27:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:28:00 [info]: 🔄 [3:28:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:28:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:29:00 [info]: 🔄 [3:29:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:29:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:30:00 [info]: 🔄 [3:30:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:30:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:31:00 [info]: 🔄 [3:31:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:31:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:32:00 [info]: 🔄 [3:32:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:32:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:33:00 [info]: 🔄 [3:33:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:33:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:34:00 [info]: 🔄 [3:34:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:34:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:35:00 [info]: 🔄 [3:35:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:35:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:36:00 [info]: 🔄 [3:36:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:36:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:37:00 [info]: 🔄 [3:37:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:37:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:38:00 [info]: 🔄 [3:38:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:38:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:39:00 [info]: 🔄 [3:39:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:39:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:40:00 [info]: 🔄 [3:40:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:40:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:41:00 [info]: 🔄 [3:41:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:41:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:42:00 [info]: 🔄 [3:42:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:42:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:43:00 [info]: 🔄 [3:43:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:43:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:44:00 [info]: 🔄 [3:44:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:44:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:45:00 [info]: 🔄 [3:45:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:45:00 [info]: ✅ No hay notificaciones pendientes
+2025-11-10 15:46:00 [info]: 🔄 [3:46:00 p. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-11-10 15:46:00 [info]: ✅ No hay notificaciones pendientes
+2025-12-23 09:08:30 [info]: ✅ Middlewares inicializados
+2025-12-23 09:08:30 [info]: ✅ Rutas inicializadas
+2025-12-23 09:08:30 [info]: ✅ Manejo de errores configurado
+2025-12-23 09:08:30 [info]: 🚀 Iniciando jobs automáticos...
+2025-12-23 09:08:30 [info]: ✅ SLA Alert Job iniciado - Schedule: 0 * * * *
+2025-12-23 09:08:30 [info]: ✅ Metric Calculation Job iniciado - Schedule: 0 0 * * *
+2025-12-23 09:08:30 [info]: 🔔 Iniciando job de notificaciones...
+2025-12-23 09:08:30 [info]: ✅ Job de notificaciones iniciado - Se ejecuta cada 1 minuto
+2025-12-23 09:08:30 [info]: ✅ Todos los jobs iniciados correctamente
+2025-12-23 09:08:30 [info]: 🚀 Servidor corriendo en puerto 3000
+2025-12-23 09:08:30 [info]: 📝 Ambiente: development
+2025-12-23 09:08:30 [info]: 🔗 API: http://localhost:3000/api
+2025-12-23 09:08:30 [info]: ❤️  Health: http://localhost:3000/health
+2025-12-23 09:08:30 [info]: ⏰ Jobs automáticos: Activos
+2025-12-23 09:08:39 [error]: AppError: Token inválido
+2025-12-23 09:08:39 [error]: AppError: Token inválido
+2025-12-23 09:08:39 [error]: AppError: Token inválido
+2025-12-23 09:08:50 [error]: AppError: Errores de validación
+2025-12-23 09:09:00 [info]: 🔄 [9:09:00 a. m.] Iniciando procesamiento de notificaciones pendientes...
+2025-12-23 09:09:00 [info]: ✅ No hay notificaciones pendientes
+2025-12-23 09:10:03 [info]: ✅ Middlewares inicializados
+2025-12-23 09:10:03 [info]: ✅ Rutas inicializadas
+2025-12-23 09:10:03 [info]: ✅ Manejo de errores configurado
