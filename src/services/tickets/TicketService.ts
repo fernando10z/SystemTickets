@@ -110,9 +110,10 @@ export class TicketService {
 
   /**
    * Listar tickets con filtros y paginación
+   * ✅ CORREGIDO: Usar findAllTickets en lugar de findAll
    */
   async listTickets(filters: any): Promise<any> {
-    return await this.ticketRepository.findAll(filters);
+    return await this.ticketRepository.findAllTickets(filters);
   }
 
   /**
@@ -121,7 +122,6 @@ export class TicketService {
   async updateTicket(ticketId: number, data: any): Promise<any> {
     const ticket = await this.getTicketById(ticketId);
 
-    // Construir objeto de actualización
     const updateData: any = {};
     if (data.titulo) updateData.titulo = data.titulo;
     if (data.descripcion) updateData.descripcion = data.descripcion;
@@ -130,7 +130,6 @@ export class TicketService {
 
     await this.ticketRepository.update('tickets', ticketId, updateData);
 
-    // Registrar en historial
     await this.ticketRepository.addHistory(ticketId, {
       usuario_id: data.updated_by,
       accion: 'ticket_updated',
@@ -148,7 +147,6 @@ export class TicketService {
 
     await this.ticketRepository.updateStatus(ticketId, estadoId);
 
-    // Registrar en historial
     await this.ticketRepository.addHistory(ticketId, {
       usuario_id: userId,
       accion: 'estado_changed',
@@ -166,7 +164,6 @@ export class TicketService {
   async assignTicket(ticketId: number, tecnicoId: number, assignedBy: number): Promise<any> {
     await this.ticketRepository.updateAssignment(ticketId, tecnicoId);
 
-    // Registrar asignación
     await this.ticketRepository.query(`
       INSERT INTO asignacion_tickets 
       (ticket_id, tecnico_id, asignado_por_id, metodo_asignacion)
@@ -182,7 +179,6 @@ export class TicketService {
   async addComment(ticketId: number, data: any): Promise<any> {
     await this.ticketRepository.addComment(ticketId, data);
 
-    // Si es la primera respuesta del técnico, actualizar tiempo de respuesta
     if (data.usuario_tipo === 'tecnico') {
       const ticket = await this.getTicketById(ticketId);
       
@@ -212,7 +208,7 @@ export class TicketService {
   async findSimilarTickets(ticketId: number): Promise<any> {
     const ticket = await this.getTicketById(ticketId);
     
-    return await this.ticketRepository.query(`
+    const [rows] = await this.ticketRepository.query(`
       SELECT t.*, 
              (LENGTH(t.titulo) - LENGTH(REPLACE(LOWER(t.titulo), LOWER(?), ''))) / LENGTH(?) as similarity_title,
              (LENGTH(t.descripcion) - LENGTH(REPLACE(LOWER(t.descripcion), LOWER(?), ''))) / LENGTH(?) as similarity_desc
@@ -231,6 +227,8 @@ export class TicketService {
       ticketId,
       ticket.categoria_id,
     ]);
+    
+    return rows;
   }
 
   /**
@@ -244,13 +242,12 @@ export class TicketService {
       FROM tickets
       WHERE codigo LIKE ?
     `, [`TKT-${fecha}-%`]);
-
-    const secuencia = result?.secuencia || 1;
     
-    return `TKT-${fecha}-${String(secuencia).padStart(4, '0')}`;
+    const secuencia = String(result?.secuencia || 1).padStart(4, '0');
+    return `TKT-${fecha}-${secuencia}`;
   }
 
-  /**
+    /**
    * Soft delete de ticket
    */
   async deleteTicket(ticketId: number, userId: number): Promise<void> {
@@ -263,5 +260,12 @@ export class TicketService {
       accion: 'ticket_deleted',
       descripcion: 'Ticket cancelado',
     });
+  }
+
+  /**
+   * Obtener estadísticas de tickets
+   */
+  async getStats(): Promise<any> {
+    return await this.ticketRepository.getTicketStats();
   }
 }

@@ -75,6 +75,20 @@ router.get(
 );
 
 /**
+ * ✅ NUEVA RUTA - AGREGAR ESTO
+ * @route   GET /api/categories/areas
+ * @desc    Listar áreas
+ * @access  Private
+ */
+router.get(
+  '/areas',
+  categoryController.listAreas
+);
+
+/**
+ * ⚠️ IMPORTANTE: Esta ruta debe ir DESPUÉS de todas las rutas específicas
+ * porque /:id captura cualquier cosa
+ * 
  * @route   GET /api/categories/:id
  * @desc    Obtener categoría por ID
  * @access  Private
@@ -112,7 +126,7 @@ router.patch(
 
 /**
  * @route   DELETE /api/categories/:id
- * @desc    Desactivar categoría
+ * @desc    Eliminar categoría (soft delete)
  * @access  Private (configuracion.categorias)
  */
 router.delete(
@@ -120,29 +134,6 @@ router.delete(
   validateId('id'),
   requirePermission('configuracion.categorias'),
   categoryController.delete
-);
-
-/**
- * @route   GET /api/categories/:id/subcategories
- * @desc    Obtener subcategorías de una categoría
- * @access  Private
- */
-router.get(
-  '/:id/subcategories',
-  validateId('id'),
-  categoryController.getSubcategories
-);
-
-/**
- * @route   GET /api/categories/:id/stats
- * @desc    Obtener estadísticas de una categoría
- * @access  Private (metricas.ver)
- */
-router.get(
-  '/:id/stats',
-  validateId('id'),
-  requirePermission('metricas.ver'),
-  categoryController.getCategoryStats
 );
 
 export default router;
